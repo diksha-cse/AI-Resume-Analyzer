@@ -1,0 +1,7 @@
+users.db
+*.pdf
+*.docx
+*.pptx
+app_old.py
+app_backup.py
+upgrade.py
