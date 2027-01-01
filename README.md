@@ -1,23 +1,27 @@
-AI Resume Analyzer
+# AI Resume Analyzer
 
 Compares a PDF resume with a job description and shows an estimated ATS score with matched and missing skills.
 
-Features
+**Live demo:** https://diksha-resume-analyzer.streamlit.app
 
-• Account creation and login
-• Resume analysis and history
-• Dashboard
-• GitHub projects and LinkedIn link
+## Features
+- Account creation and login
+- Skill matching and estimated ATS score
+- What to learn next
+- Resume quality checks and job role overlap
+- Voice feedback in English and Hindi
+- PDF report, history and dashboard
+- GitHub projects and LinkedIn link
 
-Run
+## Tech Stack
+Python, Streamlit, scikit-learn, pdfplumber, ReportLab, SQLite
 
-py -m pip install -r requirements.txt
-py -m streamlit run app.py
+## Run Locally
+    pip install -r requirements.txt
+    streamlit run app.py
 
-Tools
+## Limitations
+Only listed skills are detected. Scanned PDFs are not supported. The score is an estimate. The live demo may lose saved data, so do not use real passwords.
 
-Python, Streamlit, scikit-learn, pdfplumber, SQLite
-
-Limitations
-
-Fixed skill list. Scanned PDFs are not supported. The score is an estimate.
+## Author
+Diksha Kumari, B.Tech CSE. Built with help from AI tools.
